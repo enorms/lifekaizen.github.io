@@ -5,7 +5,7 @@ id: 'home'
 ---
 
 ## Think 
-- [Media log](https://norman.softr.app/media) - from ~2023 
+- [Media log](/media/) - from ~2023
 - [Books](https://www.goodreads.com/review/list/129122504-eric?shelf=read&sort=date_read&view=reviews) - through ~2022
 - [Idea log](https://norman.softr.app/ideas) (beta)
 
